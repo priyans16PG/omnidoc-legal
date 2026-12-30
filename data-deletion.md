@@ -1,7 +1,7 @@
 # OmniDoc Data Safety & Account Deletion Guide
 
 **Effective Date:** December 27, 2026  
-**Support Contact:** `priyansgupta17@gmail.com`
+**Support Contact:** `rebelstuart16@gmail.com`
 
 ---
 

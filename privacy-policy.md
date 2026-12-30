@@ -2,7 +2,7 @@
 
 **Effective Date:** December 27, 2026  
 **Application:** OmniDoc (Android)  
-**Support & Privacy Contact:** `priyansgupta17@gmail.com`
+**Support & Privacy Contact:** `rebelstuart16@gmail.com`
 
 ---
 

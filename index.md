@@ -8,4 +8,4 @@ OmniDoc is a 100% free, local-first document workspace backed up directly to you
 - [Terms of Service & User Agreement](./terms-of-service.md)
 - [Data Safety & Account Deletion Guide](./data-deletion.md)
 
-**Support & Privacy Contact:** `priyansgupta17@gmail.com`
+**Support & Privacy Contact:** `rebelstuart16@gmail.com`
