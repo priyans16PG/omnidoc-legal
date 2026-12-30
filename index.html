@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniDoc — Private, Encrypted Document Workspace for Android</title>
+  <meta name="description" content="OmniDoc is a 100% free, local-first Android document reader, editor, scanner, and organizer backed up directly to your own Google Drive.">
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #6366f1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px 64px; }
+    .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(99,102,241,0.18); color: #a5b4fc; font-size: 0.82rem; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: 2.3rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.25rem; margin: 28px 0 10px; color: #e2e8f0; }
+    p, li { color: #cbd5e1; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-top: 24px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn.sec { background: #334155; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+    a { color: #a5b4fc; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Android Productivity App · 100% Free</span>
+    <h1>OmniDoc</h1>
+    <p><strong>OmniDoc</strong> is a private, local-first document workspace for Android. It lets you read, edit, annotate, scan, convert, and organize PDF, DOCX, XLSX, PPTX, Markdown, e-book, and image files directly on your device — with optional encrypted backup to your own Google Drive.</p>
+
+    <div class="card">
+      <h2>Purpose &amp; How OmniDoc Uses Google Drive</h2>
+      <ul>
+        <li><strong>Local-First &amp; Zero-Backend:</strong> Your documents stay exclusively on your Android device and in your personal Google Drive under the <code>OmniDoc Backup/</code> folder. OmniDoc has no developer servers, no ads, and no analytics trackers.</li>
+        <li><strong>Least-Privilege Google Drive Scope:</strong> OmniDoc requests only the non-sensitive <code>https://www.googleapis.com/auth/drive.file</code> scope, restricting access solely to files created or explicitly opened by you in OmniDoc.</li>
+        <li><strong>On-Device Security:</strong> Files are encrypted at rest using Google Tink AES-256-GCM and SQLCipher, protected by Android Keystore hardware-backed keys, with optional biometric app lock.</li>
+        <li><strong>Offline Tools:</strong> Built-in document scanning and OCR text recognition run 100% locally on your phone.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Legal Policies &amp; User Agreements</h2>
+      <p>Review our official documentation regarding privacy, Google API Limited Use compliance, terms of use, and data deletion:</p>
+      <div class="links">
+        <a class="btn" href="./privacy-policy/">Privacy Policy</a>
+        <a class="btn sec" href="./terms-of-service/">Terms of Service</a>
+        <a class="btn sec" href="./data-deletion/">Data Safety &amp; Deletion</a>
+      </div>
+    </div>
+
+    <footer>
+      <p><strong>Application:</strong> OmniDoc (<code>com.omnidoc.app</code>)<br>
+      <strong>Support &amp; Privacy Contact:</strong> <a href="mailto:rebelstuart16@gmail.com">rebelstuart16@gmail.com</a></p>
+      <p>OmniDoc is an independent software product and is not affiliated with, sponsored by, or endorsed by Google LLC or Microsoft Corporation.</p>
+    </footer>
+  </main>
+</body>
+</html>
